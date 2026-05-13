@@ -5,13 +5,16 @@
 	"module": "cli.ts",
 	"type": "module",
 	"bin": {
-		"ao": "cli.ts"
+		"aoc": "cli.ts"
 	},
 	"scripts": {
-		"build": "bun build cli.ts --compile --outfile $HOME/.bun/bin/ao"
+		"build": "bun build cli.ts --compile --outfile $HOME/.bun/bin/aoc"
 	},
 	"devDependencies": {
 		"@types/bun": "latest",
 		"typescript": "^6"
+	},
+	"dependencies": {
+		"@number0/iroh": "^0.35.0"
 	}
 }
